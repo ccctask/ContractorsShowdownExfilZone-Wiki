@@ -1,0 +1,135 @@
+.page {
+  width: min(980px, 94vw);
+  margin: 24px auto 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.leftActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.backLink {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #fff;
+  padding: 8px 10px;
+  color: #345d96;
+  text-decoration: none;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(18, 70, 151, 0.08);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.headerBlock {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+}
+
+.traderName {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.headerBlock h1 {
+  margin-top: 6px;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 8px;
+  background: #fff2e7;
+  color: #9e3e00;
+  border: 1px solid #ffd2b5;
+  border-radius: 999px;
+  font-size: 12px;
+  padding: 4px 9px;
+}
+
+.eventNote {
+  margin-top: 8px;
+  color: #6f4929;
+  font-size: 13px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.section h3 {
+  font-size: 15px;
+  color: #365b90;
+}
+
+.section ul {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  line-height: 1.5;
+}
+
+.pendingButton,
+.doneButton {
+  border: 1px solid;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.pendingButton {
+  border-color: #84afe9;
+  background: #f3f8ff;
+  color: #0f5fbe;
+}
+
+.doneButton {
+  border-color: #6eb88a;
+  background: #e9f8ef;
+  color: #0e7842;
+}
+
+@media (max-width: 760px) {
+  .page {
+    width: min(98vw, 980px);
+    margin-top: 12px;
+  }
+
+  .topBar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .leftActions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .headerBlock h1 {
+    font-size: 23px;
+  }
+}

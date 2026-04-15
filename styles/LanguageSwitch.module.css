@@ -1,0 +1,25 @@
+.switchWrap {
+  display: inline-flex;
+  background: #edf4ff;
+  border: 1px solid #c4d8f7;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.item {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 13px;
+  color: #275594;
+  text-decoration: none;
+}
+
+.item:hover {
+  text-decoration: none;
+  background: #dfeefe;
+}
+
+.active {
+  background: #0a73ed;
+  color: #fff;
+}

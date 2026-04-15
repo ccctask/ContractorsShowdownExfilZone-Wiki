@@ -1,0 +1,1379 @@
+{
+  "regiment-a-different-style": {
+    "title": "不同的风格",
+    "requirements": [
+      "用步枪消灭 8 名承包商或拾荒者"
+    ],
+    "rewards": [
+      "16000 EZD、2490 EXP、10 个军团信任点"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-taste-of-life": {
+    "title": "品味生活",
+    "requirements": [
+      "提交 1 瓶啤酒"
+    ],
+    "rewards": [
+      "15000 EZD、3000 EXP、70 军团信任点",
+      "30 发 5.45x39 FMJ、AKS-74U、1 个 30 发 5.45x39 弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "regiment-explosive-romance": {
+    "title": "爆炸性的浪漫",
+    "requirements": [
+      "找到伊戈尔的阿尔蒂购买火药",
+      "找到伊戈尔的动力站火药",
+      "上交伊戈尔的阿尔蒂购买火药",
+      "上交伊戈尔的动力站火药"
+    ],
+    "rewards": [
+      "15000 EZD、4560 EXP、10 个军团信任点",
+      "1 RGN 手榴弹、1 RGO 手榴弹、1 VOG-25 手榴弹"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "regiment-submachine-guns": {
+    "title": "冲锋枪",
+    "requirements": [
+      "使用冲锋枪消灭 8 名承包商或拾荒者"
+    ],
+    "rewards": [
+      "35000 EZD、8820 EXP、40 个军团信任点",
+      "30 .45ACP L-Match、M3A1 .45ACP SMG、M3A1 .45ACP 30 发弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "regiment-shades-for-boom": {
+    "title": "Boom 的色调",
+    "requirements": [
+      "到达郊区的“24小时汽车维修”大楼",
+      "找到伊戈尔的太阳镜",
+      "上交伊戈尔的太阳镜"
+    ],
+    "rewards": [
+      "35000 EZD、4560 EXP、40 个军团信任点",
+      "30 5.45x39 PP、AKM 7.62x39、AK74 5.45 30 发弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "regiment-shotgun-shock": {
+    "title": "霰弹枪冲击",
+    "requirements": [
+      "使用泵动霰弹枪消灭 5 名承包商或拾荒者"
+    ],
+    "rewards": [
+      "35000 EZD、7260 EXP、40 个军团信任点",
+      "45 12 号 Flechette、Sjogren 12 号自动霰弹枪"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "regiment-pistol-glory": {
+    "title": "手枪荣耀",
+    "requirements": [
+      "用手枪消灭 6 名承包商或拾荒者"
+    ],
+    "rewards": [
+      "35000 EZD、7260 EXP、30 个军团信任点",
+      "30 7.62x39 PS、AKMN-G、AKM 金属 30 发弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "regiment-reading-habits": {
+    "title": "阅读习惯",
+    "requirements": [
+      "上交 1 个手电筒",
+      "交上 1 D 电池"
+    ],
+    "rewards": [
+      "35000 EZD、7260 EXP、30 个军团信任点、",
+      "30 7.62x39 PS、AKMN-G 7.62x39、AKM 7.62x39 30 发金属弹匣"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-firepower-roundup-i": {
+    "title": "火力综述 I",
+    "requirements": [
+      "上交 1 支在 Raid 中发现的 M92 手枪，",
+      "上交 1 支在突袭中发现的 M1928 手枪"
+    ],
+    "rewards": [
+      "35000 EZD、8820 EXP、20 个军团信任点、",
+      "30 枚 12ga 箭弹、2 枚 F-1 手榴弹、",
+      "1把M590 12ga泵动霰弹枪"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-firepower-roundup-ii": {
+    "title": "火力综述 II",
+    "requirements": [
+      "上交 Raid 中发现的 1 个 AKS74U，",
+      "上交 1 个在 Raid 中发现的 AR15 猎人"
+    ],
+    "rewards": [
+      "35000 EZD、10920 EXP、20 个军团信任点、",
+      "30 7.62x39 PS、SKS 7.62x39 半弹、SKS 7.62x39 15 发弹匣"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-hunter": {
+    "title": "猎人",
+    "requirements": [
+      "栓动式：消灭 5 个目标"
+    ],
+    "rewards": [
+      "35000 EZD、8820 EXP、40 个军团信任点",
+      "45 7.62x54R、莫辛-1891 7.62x54R"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-firepower-roundup-iii": {
+    "title": "火力综述 III",
+    "requirements": [
+      "上交 1 枚在突袭中发现的 M67 手榴弹",
+      "上交 1 枚在突袭中发现的 F-1 手榴弹",
+      "上交突袭中发现的 RGD-5 手榴弹"
+    ],
+    "rewards": [
+      "35000 EZD、10920 EXP、20 个军团信任点、",
+      "2 M67 手榴弹、2 RGD-5 手榴弹"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-my-favorite-i-akm": {
+    "title": "我最喜欢的一：AKM",
+    "requirements": [
+      "AKM系列：消灭12个目标"
+    ],
+    "rewards": [
+      "35000 EZD、17520 EXP、40 个军团信任点、",
+      "1 AK-74N Mod MMC 5.45x39、2 AK74 5.45x39 30 发弹匣"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-my-favorite-ii-g18": {
+    "title": "我最喜欢的II：G18",
+    "requirements": [
+      "Glock 18c 系列：消灭 6 个目标"
+    ],
+    "rewards": [
+      "35000 EZD、17520 EXP、40 个军团信任点、",
+      "2 7.62x39 30 发 P 弹匣"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-my-favorite-iii-sjogren": {
+    "title": "我最喜欢的三：干燥",
+    "requirements": [
+      "干燥系列：消灭8个目标"
+    ],
+    "rewards": [
+      "35000 EZD、17520 EXP、40 个军团信任点、",
+      "45 支 12ga Flechette、1 把 Flame12 12ga 自动霰弹枪、",
+      "1 Flame12 12ga 10 发弹匣"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-my-favourite-iiii-mosin": {
+    "title": "我的最爱III：莫辛",
+    "requirements": [
+      "莫辛系列：消灭4个目标"
+    ],
+    "rewards": [
+      "35000 EZD、17520 EXP、60 个军团信任点、",
+      "30 7.62x39 BP，1 AKS-74U Mod FZ 5.45x39，",
+      "1 AK74 5.45x39 30 发弹匣"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-the-best-can": {
+    "title": "最好的可以",
+    "requirements": [
+      "提交 5 罐豌豆"
+    ],
+    "rewards": [
+      "35000 EZD、8820 EXP、20 个军团信任点",
+      "AKMN 7.62x39、2 AKM 7.62x39 30 发金属弹匣"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-into-the-lion-s-den": {
+    "title": "进入狮子的巢穴",
+    "requirements": [
+      "找到军官的后室，交出在突袭中找到的 1 个 Malyuk762"
+    ],
+    "rewards": [
+      "35000 EZD、17520 EXP、60 个军团信任点、",
+      "30 个 7.62x39 AP、1 个 Malyuk762 7.62x39、",
+      "1 7.62x39 30 发 P 弹匣"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-war-within-self": {
+    "title": "自我战争",
+    "requirements": [
+      "消除 30 名承包商或拾荒者"
+    ],
+    "rewards": [
+      "35000 EZD、17520 EXP、60 个军团信任点、",
+      "30 个 7.62x39 AP、1 个 MX-AKM 7.62x39、",
+      "1 7.62x39 30 发 P 弹匣"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-intermissions": {
+    "title": "中场休息",
+    "requirements": [
+      "上交 1 个打火机"
+    ],
+    "rewards": [
+      "35000 EZD、21216 EXP、60 个军团信任点、",
+      "45 7.62x54R PS、PKP 7.62x54R LMG 步枪、PKP 80 发鼓"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "regiment-taste-of-life-ii": {
+    "title": "品味生活 II",
+    "requirements": [
+      "马克1号酒桶，找到惠氏干红葡萄酒",
+      "上交惠氏干红葡萄酒",
+      "成功从西北风车中提取",
+      "成功从农场路撤离"
+    ],
+    "rewards": [
+      "35000 EZD、11520 EXP、10 个军团信任点",
+      "莫辛 PU 3.5x 瞄准镜，Mosin-91/30 7.62x54R"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-supply-shortage": {
+    "title": "供应短缺",
+    "requirements": [
+      "上交在突袭中发现的 3 件家居用品"
+    ],
+    "rewards": [
+      "15000 EZD、10 NTG 信任点、2180 EXP、2 能量棒、",
+      "2 民用注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-health-basics": {
+    "title": "健康基础知识",
+    "requirements": [
+      "上交 1 只鼠标"
+    ],
+    "rewards": [
+      "15000 EZD、10 NTG 信任点、2480 EXP、2 个医用注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-friend-referral": {
+    "title": "好友推荐",
+    "requirements": [
+      "到达郊区的 Altibuy 市场",
+      "在 Altibuy 市场寻找浴室",
+      "找到玛吉珍贵的相机",
+      "交出玛吉珍贵的相机"
+    ],
+    "rewards": [
+      "15000 EZD、10 NTG 信任点、2160 EXP、1 绷带、",
+      "1 缝合器，1 民用注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-a-friendly-visit": {
+    "title": "友好访问",
+    "requirements": [
+      "到达郊区的别墅",
+      "到达郊区的补给站"
+    ],
+    "rewards": [
+      "15000 EZD、20 NTG 信任点、3000 EXP、2 个军用注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-reconnect": {
+    "title": "重新连接",
+    "requirements": [
+      "到达郊区的汽车旅馆",
+      "找到玛吉的收音机",
+      "上交玛吉的收音机"
+    ],
+    "rewards": [
+      "30000 EZD、50 NTG 信任点、4560 EXP、2 个大号肉罐头、3 个止痛药"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-intercepted-signal": {
+    "title": "截获信号",
+    "requirements": [
+      "Mark 3 带标记的 TRUPIK 卡车"
+    ],
+    "rewards": [
+      "30000 EZD、30 NTG 信任点、7250 EXP、2 个紧凑口粮、2 个军用注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-when-it-rains-it-pours": {
+    "title": "下雨的时候，倾盆大雨",
+    "requirements": [
+      "打开 3 个阀门",
+      "上交 3 条绝缘胶带"
+    ],
+    "rewards": [
+      "30000 EZD、30 NTG 信任点、7260 EXP、2 个军用注射器、2 个高级注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-ntg-investigation-i": {
+    "title": "NTG调查一",
+    "requirements": [
+      "到达汽车旅馆附近的办公楼，",
+      "找到办公楼2F锁室，",
+      "成功从郊区撤离"
+    ],
+    "rewards": [
+      "30000 EZD、7260 EXP、30 NTG 信任点、EliteOps Green"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-ntg-investigation-ii": {
+    "title": "NTG调查二",
+    "requirements": [
+      "标记克利夫顿的 1 号和 2 号风车"
+    ],
+    "rewards": [
+      "30000 EZD、8820 EXP、30 NTG 信任点、",
+      "苏打饮料L、P4兴奋剂注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-coffee-break": {
+    "title": "茶歇",
+    "requirements": [
+      "提交 5 杯咖啡"
+    ],
+    "rewards": [
+      "30000 EZD、8820 EXP、30 个 NTG 信任点、3 个吗啡注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-private-clinic": {
+    "title": "私人诊所",
+    "requirements": [
+      "找到私人诊所，找到玛吉的医疗包，",
+      "上交玛吉的医疗包"
+    ],
+    "rewards": [
+      "30000 EZD、8820 EXP、50 NTG 信任点、EliteOps Green"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-equipment-upgrade": {
+    "title": "装备升级",
+    "requirements": [
+      "上交无线电扫描仪，上交无线电"
+    ],
+    "rewards": [
+      "30000 EZD、10920 EXP、60 NTG 信任点、3 H.C.兴奋剂注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-keys-to-safety-i": {
+    "title": "安全要点 I",
+    "requirements": [
+      "交回突袭中找到的 201 号汽车旅馆和 206 号汽车旅馆钥匙"
+    ],
+    "rewards": [
+      "30000 EZD、10920 EXP、20 NTG 信任点、Bearkery 存储密钥"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-key-to-safety-ii": {
+    "title": "安全关键二",
+    "requirements": [
+      "上交东坝入口钥匙 &",
+      "突袭中发现西坝入口钥匙"
+    ],
+    "rewards": [
+      "30000 EZD、10920 EXP、20 NTG 信任点、码头办公室钥匙"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-shadows-of-the-truth-i": {
+    "title": "真相的阴影我",
+    "requirements": [
+      "找到东湾塔，找到NTG医疗报告，",
+      "到达工厂C区，找到NTG体检报告",
+      "上交 2 份 NTG 医疗报告"
+    ],
+    "rewards": [
+      "30000 EZD、10920 EXP、50 NTG 信任点、3 个肾上腺素注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-bearing-burdens": {
+    "title": "轴承负荷",
+    "requirements": [
+      "交上3块蓄电池"
+    ],
+    "rewards": [
+      "30000 EZD、10920 EXP、50 NTG 信任点、3 KB-22 兴奋剂注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-path-th-escape-i": {
+    "title": "逃亡之路 I",
+    "requirements": [
+      "成功从断桥下海岸撤离，",
+      "及北码头"
+    ],
+    "rewards": [
+      "30000 EZD、17520 EXP、50 NTG 信任点、3 个 P4 兴奋剂注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-shadows-of-the-truth-ii": {
+    "title": "真相的阴影II",
+    "requirements": [
+      "找到NTG体检报告商城-1F，",
+      "查找 NTG 医疗报告 大坝事故卡车，",
+      "在地堡中找到NTG医疗报告，上交3份NTG医疗报告"
+    ],
+    "rewards": [
+      "30000 EZD、17520 EXP、60 NTG 信任点、工厂 B 区密钥"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-path-th-escape-ii": {
+    "title": "逃亡之路II",
+    "requirements": [
+      "成功从西线铁路中提取，",
+      "& 地铁东口"
+    ],
+    "rewards": [
+      "17520 EXP，50 NTG 信任点，",
+      "肾上腺素注射器，H.C.兴奋剂注射器，",
+      "KB-22兴奋剂注射器、P4兴奋剂注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-death-by-deception": {
+    "title": "被欺骗而死",
+    "requirements": [
+      "交出Raid中找到的军械库钥匙和下水道房间钥匙"
+    ],
+    "rewards": [
+      "30000 EZD、21216 EXP、20 NTG 信任点、下水道出口钥匙、",
+      "2 肾上腺素注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-shrouded-in-shadows": {
+    "title": "笼罩在阴影中",
+    "requirements": [
+      "马克 4 个裹尸袋，找到玛吉的医疗包，",
+      "上交玛吉的医疗包"
+    ],
+    "rewards": [
+      "30000 EZD、17520 EXP、50 NTG 信任点、G.N.J.背包，",
+      "2 KB-22 兴奋剂注射器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-rest-in-deep": {
+    "title": "深度休息",
+    "requirements": [
+      "到达惠氏农舍，找到地下室，",
+      "寻找失踪的学者"
+    ],
+    "rewards": [
+      "30000 EZD、5260 EXP、10 NTG 信任点、Odldos 黑色背包"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ntg-golden-dark-lager": {
+    "title": "金色黑啤酒",
+    "requirements": [
+      "上交 1 份节日啤酒"
+    ],
+    "rewards": [
+      "26000，黑啤酒 G +1"
+    ],
+    "prerequisitesText": [],
+    "eventNote": "擦拭 2025 年 4 月"
+  },
+  "trupiks-lights-on": {
+    "title": "灯亮",
+    "requirements": [
+      "上交 3 件在 Raid 中发现的易燃物品"
+    ],
+    "rewards": [
+      "15000 EZD、2160 EXP、1 HQ 动力燃料罐 L"
+    ],
+    "prerequisitesText": [
+      "没有任何"
+    ],
+    "eventNote": null
+  },
+  "trupiks-the-source-of-life": {
+    "title": "生命之源",
+    "requirements": [
+      "消灭郊区的 3 个拾荒者"
+    ],
+    "rewards": [
+      "15000 EZD、2160 EXP、1 .45 ACP 弹药箱、",
+      "1 个 5.56x45 弹药箱，1 个 9x19 弹药箱，",
+      "能够升级集水器"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "trupiks-handy-tools": {
+    "title": "方便的工具",
+    "requirements": [
+      "寻找面包店",
+      "找到约翰尼的钻头，交出约翰尼的钻头"
+    ],
+    "rewards": [
+      "35000 EZD、2490 EXP、收藏箱"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "trupiks-homecoming": {
+    "title": "归来",
+    "requirements": [
+      "到达郊区的海德镇",
+      "找到约翰尼的家庭录像带",
+      "上交约翰尼的家庭磁带"
+    ],
+    "rewards": [
+      "27000 欧元，2490 经验",
+      "1 12 号弹药箱、1 5.45x39 弹药箱、1 7.62x39 弹药 Pox"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "trupiks-target-practice": {
+    "title": "打靶",
+    "requirements": [
+      "到达海德镇警察局",
+      "找到射击场钥匙",
+      "上交射击场钥匙"
+    ],
+    "rewards": [
+      "31000 欧元，4560 经验"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "trupiks-speaking-of-finance": {
+    "title": "说到金融",
+    "requirements": [
+      "上交突袭中发现的 5 件电子物品"
+    ],
+    "rewards": [
+      "30000 欧元, 4560 经验值"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-handshake": {
+    "title": "握手",
+    "requirements": [
+      "郊区摘录"
+    ],
+    "rewards": [
+      "15000 EZD、2160 EXP、10 ARK 信任点、30 9x19 弹药、1 BX4 SMG"
+    ],
+    "prerequisitesText": [
+      "没有任何"
+    ],
+    "eventNote": null
+  },
+  "ark-friendly-reminder": {
+    "title": "友情提示",
+    "requirements": [
+      "消灭 4 名承包商或拾荒者"
+    ],
+    "rewards": [
+      "15000 EZD、2490 EXP、20 ARK 信任点、30 5.56x45 mk318 弹药、",
+      "1把M4A1 5.56x45突击步枪，1把30发5.56x45 STANAG弹匣"
+    ],
+    "prerequisitesText": [
+      "握手"
+    ],
+    "eventNote": null
+  },
+  "ark-recon-i": {
+    "title": "侦察一号",
+    "requirements": [
+      "到达郊区军营",
+      "上交在 Raid 中发现的 4 件英特尔物品"
+    ],
+    "rewards": [
+      "15000 EZD、2490 EXP、20 ARK 信任点、美国军用 M1 二战头盔"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ark-lost-and-found": {
+    "title": "失物招领",
+    "requirements": [
+      "到达郊区汽车旅馆附近的办公楼",
+      "找到士兵携带的英特尔手机方舟",
+      "上交英特尔 Phone ARK"
+    ],
+    "rewards": [
+      "18000 EZD、3000 EXP、50 个 ARK 信任点、1 个 MP5 瞄准镜导轨、",
+      "1 个 OCP-7 瞄准镜、30 个 9x19 PST、1 个 MP5、1 个 MP5 30 发弹匣"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ark-tracking-device": {
+    "title": "追踪装置",
+    "requirements": [
+      "上交 3 件在 Raid 中发现的电子物品",
+      "上交突袭中发现的 2 块电池（任何类型）"
+    ],
+    "rewards": [
+      "35000 EZD、7600 EXP、20 ARK 信任点"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "ark-where-did-the-trucks-go": {
+    "title": "卡车去哪儿了",
+    "requirements": [
+      "Mark 3 ARK 卡车在郊区有标记"
+    ],
+    "rewards": [
+      "26000 EZD、7620 EXP、20 ARK 信任点",
+      "30 5.56x45 MK318、M4A1 CQBR 步枪、1 30 发 5.56x45 STANAG 弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-imposter": {
+    "title": "冒名顶替者",
+    "requirements": [
+      "到达海德镇警察局",
+      "消灭Boss“铁狼”"
+    ],
+    "rewards": [
+      "60000 EZD、8820 EXP、70 ARK 信任点",
+      "30 5.56x45 MK318、M4A1“特工”、1 30 发 5.56x45 STANAG 弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-inviting-troubles": {
+    "title": "招来麻烦",
+    "requirements": [
+      "消灭水坝中的 11 名拾荒者"
+    ],
+    "rewards": [
+      "32000 EZD、8820 EXP、30 ARK 信任点",
+      "30 9x19 AP、G18C、1 个 17 发 G18C 弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-the-saboteur": {
+    "title": "破坏者",
+    "requirements": [
+      "到达东断桥、西断桥；大坝上设有标记装置的西断桥码头和东断桥码头"
+    ],
+    "rewards": [
+      "30000 EZD、8820 EXP、30 ARK 信任点",
+      "30 7.62x51 M80、M1911、1 10 发 M4DA5 7.62x51"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-recon-ii": {
+    "title": "侦察二号",
+    "requirements": [
+      "找到达姆的码头办公室，找到汤米的棒球相机，上交汤米的棒球相机"
+    ],
+    "rewards": [
+      "36000 EZD、10920 EXP、40 方舟信任点",
+      "30 7.62x51 M80，FAL，1 发 20 发 7.62x51 FAL 弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-on-the-trail": {
+    "title": "在路上",
+    "requirements": [
+      "找到大坝旁边的军营，找到大坝旁边的第二个军营，找到断桥旁边的第三个军营，标记军营旁边所有3辆坦克"
+    ],
+    "rewards": [
+      "80000 EZD、10920 EXP、20 ARK 信任点",
+      "EVO3 SMG、2 个 EVO3 50 发弹鼓"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-deterrence-i": {
+    "title": "威慑一号",
+    "requirements": [
+      "使用 M16A2 系列消灭 11 个目标"
+    ],
+    "rewards": [
+      "60000 EZD、10920 EXP、10 ARK 信任点"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-the-betrayer": {
+    "title": "背叛者",
+    "requirements": [
+      "找到TRUPIK商场的屋顶，消灭背叛者，找到并交出方舟软盘"
+    ],
+    "rewards": [
+      "60000 EZD、17520 EXP、70 ARK 信任点",
+      "30 5.56x45 MK318、RC416 步枪、1 30 发 5.56x45 STANAG 弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-recon-iii": {
+    "title": "侦察III",
+    "requirements": [
+      "找到克利夫顿的杂货店和艾利斯店；成功从东南路撤离"
+    ],
+    "rewards": [
+      "60000 EZD、10920 EXP、30 ARK 信任点",
+      "1 个 StormGruff、1 个 PEQ 激光器、1 个 PiTechS3 BK、1 个 ARSD 抑制器"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-deterrence-ii": {
+    "title": "威慑II",
+    "requirements": [
+      "使用 M4A1 系列消灭 10 个目标"
+    ],
+    "rewards": [
+      "60000 EZD、10920 EXP、30 ARK 信任点",
+      "M4A1 步枪，1 支 30 发 5.56x45 STANAG 弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-step-up-the-track": {
+    "title": "走上正轨",
+    "requirements": [
+      "到达工厂A区；标记所有 3 个储罐"
+    ],
+    "rewards": [
+      "60000 EZD、10920 EXP、30 ARK 信任点",
+      "30 5.56x45 MK318、M16A2 步枪、1 30 发 5.56x45 STANAG 弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-surveillance": {
+    "title": "监视",
+    "requirements": [
+      "上交3盘录像带"
+    ],
+    "rewards": [
+      "60000 EZD、17520 EXP、ARK 信任点",
+      "30 7.62x51 M80、AR-308 步枪、AR-308 10 发 7.62x51 弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-deterrence-iii": {
+    "title": "威慑III",
+    "requirements": [
+      "使用 AR15 系列消灭 10 个目标"
+    ],
+    "rewards": [
+      "60000 EZD、17520 EXP、40 ARK 信任点",
+      "2 60 发 SF 鼓 5.56x45 STANAG 弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-the-battle-of-the-dam": {
+    "title": "大坝之战",
+    "requirements": [
+      "找到大坝内部变电站",
+      "消灭水坝BOSS"
+    ],
+    "rewards": [
+      "60000 EZD、17520 EXP、70 ARK 信任点",
+      "30 5.56x45 M995、M16A2 步枪、1 30 发 5.56x45 STANAG 弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-the-way-down": {
+    "title": "下降之路",
+    "requirements": [
+      "找到猎犬雕像、公共淋浴间和地下医疗基地大厅"
+    ],
+    "rewards": [
+      "60000 EZD、17520 EXP、30 ARK 信任点",
+      "60 7.62x51 M993"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-undercurrents": {
+    "title": "暗流",
+    "requirements": [
+      "消灭 Metro 中的 15 个 Scav"
+    ],
+    "rewards": [
+      "60000 EZD、17520 EXP、30 ARK 信任点",
+      "30 7.62x51 M61、M4DA5 栓动步枪、1 M4DA5 7.62x51 10 发弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-entangled-paths-i": {
+    "title": "纠缠的路径 I",
+    "requirements": [
+      "在厕所和仓库中寻找秘密通道"
+    ],
+    "rewards": [
+      "60000 EZD、21216 EXP、30 ARK 信任点",
+      "30 7.62x51 M61、SECA 17 BK、1 SECA 17 BK 7.62x51 20 发弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-entangled-paths-ii": {
+    "title": "纠缠路径 II",
+    "requirements": [
+      "成功从军事基地提取，以及北部下水道提取"
+    ],
+    "rewards": [
+      "60000 EZD、21216 EXP、30 ARK 信任点",
+      "30 发 5.56x45 AP、M4A1 Mod DD、1 P-Mag 5.56x45 30 发 STANAG 弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-big-guys": {
+    "title": "大佬们",
+    "requirements": [
+      "标记所有 3 个没有医疗标志的 BMP 坦克"
+    ],
+    "rewards": [
+      "60000 EZD、21216 EXP、30 ARK 信任点",
+      "30 5.56x45 AP、M4A1 Mod DD、2 P-Mag 5.56x45 30 发 STANAG 弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-ruler-in-the-depths": {
+    "title": "深渊的统治者",
+    "requirements": [
+      "找到控制室",
+      "消灭地铁BOSS"
+    ],
+    "rewards": [
+      "300000 EZD、35360 EXP、30 ARK 信任点",
+      "30 6.8 混合型、XM5、XM5 6.8 25 圆形弹匣"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "ark-the-troublemaker-in-red": {
+    "title": "红衣麻烦制造者",
+    "requirements": [
+      "消灭红盔怪人"
+    ],
+    "rewards": [
+      "20000 EZD、2 个节日瓶、6 个节日饼干"
+    ],
+    "prerequisitesText": [],
+    "eventNote": "2024 年圣诞节"
+  },
+  "ark-beers-and-buns": {
+    "title": "啤酒和面包",
+    "requirements": [
+      "探访TRUPIK商场一楼的汉堡店"
+    ],
+    "rewards": [
+      "20000 EZD、黑啤酒 G +1、节日啤酒 +7"
+    ],
+    "prerequisitesText": [],
+    "eventNote": "擦拭 2025 年 4 月"
+  },
+  "ark-festival-security": {
+    "title": "节日安保",
+    "requirements": [
+      "消灭铁狼、掠夺者、骷髅和铁甲舰"
+    ],
+    "rewards": [
+      "50000 EZD、黑啤酒 G +5、节日啤酒 +10"
+    ],
+    "prerequisitesText": [],
+    "eventNote": "擦拭 2025 年 4 月"
+  },
+  "boulder-forge-secret-stash-1": {
+    "title": "秘密藏匿处 1",
+    "requirements": [
+      "前往郊区的露天汽车影院",
+      "找到马克西米利安的金杯",
+      "上交马克西米利安的金杯"
+    ],
+    "rewards": [
+      "20000 EZD、20 个铸造信任点、4580 EXP、1 件软甲、",
+      "1 个弹匣袋 M"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-better-safe-than-sorry-l": {
+    "title": "安全总比后悔好",
+    "requirements": [
+      "找到检查点",
+      "找到卡车卸货站",
+      "找到 2 间黄色小屋"
+    ],
+    "rewards": [
+      "20k，锻造信任点 +30，exp 4560",
+      "自行车防护头盔+1，弹匣袋M+1，弹匣袋S+1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-covert-evacuation": {
+    "title": "隐蔽疏散",
+    "requirements": [
+      "寻找郊区的地下室提取物",
+      "成功从郊区撤离"
+    ],
+    "rewards": [
+      "20k，方舟装备+50，exp 7260，",
+      "RaidExplorer 黑色 +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-all-pieces-together-l": {
+    "title": "所有部件组合在一起 l",
+    "requirements": [
+      "上交6本笔记本"
+    ],
+    "rewards": [
+      "20k，exp 7260，ARK代表+20，降落伞训练头盔+1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-all-pieces-together-2": {
+    "title": "所有部件在一起 2",
+    "requirements": [
+      "上交 6 部旧手机"
+    ],
+    "rewards": [
+      "待定"
+    ],
+    "prerequisitesText": [],
+    "eventNote": null
+  },
+  "boulder-forge-purge-the-ranks": {
+    "title": "清除队伍",
+    "requirements": [
+      "找到马克西米利安的 3 块金锭，交出马克西米利安的 3 块金锭"
+    ],
+    "rewards": [
+      "20000 EZD、8820 EXP、20 ARK 装备信任点、弹匣袋 M +3"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-better-safe-then-sorry-l": {
+    "title": "安全一点比较抱歉",
+    "requirements": [
+      "找到检查站，找到卡车卸货站，",
+      "找到2个黄色的房子"
+    ],
+    "rewards": [
+      "20000 EZD、4560 EXP、30 ARK 装备信任点、自行车防护头盔 +1、",
+      "弹匣袋 M +1，弹匣袋 S +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-all-pieces-together-lll": {
+    "title": "所有的部分都在一起 lll",
+    "requirements": [
+      "上交6盘磁带"
+    ],
+    "rewards": [
+      "20000 EZD、8820 EXP、20 ARK 装备信任点、弹匣袋 L +4"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-all-pieces-together-lv": {
+    "title": "所有部件组合在一起 IV",
+    "requirements": [
+      "上交3个相机"
+    ],
+    "rewards": [
+      "20000 EZD、17520 EXP、40 ARK Gear 信任点、HyperTec StorageBag +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-better-safe-than-sorry-ll": {
+    "title": "安全总比后悔好",
+    "requirements": [
+      "找到Altibuy附近的水塔，找到TRUPIK广场的绿色帐篷，",
+      "找到小屋立交桥，成功撤离郊区"
+    ],
+    "rewards": [
+      "20000 EZD、8820 EXP、20 ARK 装备信任点、6B47 军用头盔 +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-the-collector": {
+    "title": "收藏家",
+    "requirements": [
+      "交出CS人物St，中等干员#2，精英干员#3，",
+      "重型操作员 #4、轻型操作员 #5、操作员 #6 和 CS 人物 G"
+    ],
+    "rewards": [
+      "20000 EZD、35360 EXP、40 ARK Gear 信任点、显卡 +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-don-t-play-with-fire": {
+    "title": "不要玩火",
+    "requirements": [
+      "用标记装置标记 3 个北谷仓；上交在突袭中发现的 4 件可燃物品"
+    ],
+    "rewards": [
+      "20000 EZD、10920 EXP、30 ARK 装备信任点、弹匣袋 M +4"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-secret-stash-ll": {
+    "title": "秘密藏匿II",
+    "requirements": [
+      "找到理发店旁边的走私藏身处，",
+      "找到坝区的掩体，找到马克西米利安的金球，",
+      "交出马克西米利安的金球奖"
+    ],
+    "rewards": [
+      "20000 EZD、10920 EXP、30 ARK 装备信任点、弹匣袋双 +4"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-seeing-is-believing": {
+    "title": "眼见为实",
+    "requirements": [
+      "马克湾 1、2、3 号塔和 4 号塔"
+    ],
+    "rewards": [
+      "20000 EZD、10920 EXP、40 ARK 装备信任点、AN/PVS 31 夜视 +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-cold-hard-cash-l": {
+    "title": "冷硬现金 l",
+    "requirements": [
+      "上交1金锭"
+    ],
+    "rewards": [
+      "70000 EZD、17520 EXP、40 ARK 装备信任点、ACH 头盔 +1、",
+      "ACH 面罩 +1，狂暴 +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-cold-hard-cash-ll": {
+    "title": "冷硬现金 ll",
+    "requirements": [
+      "在码头标记第一台和第二台叉车，标记第一台和第二台",
+      "工厂里的叉车"
+    ],
+    "rewards": [
+      "20000 EZD、17520 EXP、40 ARK 装备信任点、ACH 面罩 +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-cold-hard-cash-lll": {
+    "title": "冷硬现金lll",
+    "requirements": [
+      "找到马克西米利安的 3 个金锭，交出马克西米利安的 3 个金锭，",
+      "找到顶部起重机"
+    ],
+    "rewards": [
+      "20000 EZD、17520 EXP、40 ARK 装备信任点、Rampage OD +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-better-safe-than-sorry-lll": {
+    "title": "安全总比后悔好",
+    "requirements": [
+      "找到西入口塔，找到消防塔，找到大坝发电室"
+    ],
+    "rewards": [
+      "20000 EZD、17520 EXP、40 ARK 装备信任点、PASGT 头盔 +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-business-development": {
+    "title": "业务发展",
+    "requirements": [
+      "成功从露天电影院、中央掩体中撤离，",
+      "& 地铁北出口"
+    ],
+    "rewards": [
+      "20000 EZD、21216 EXP、40 ARK 装备信任点、ApexBK +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-hack-to-play": {
+    "title": "破解玩",
+    "requirements": [
+      "到达工厂B区，找到游戏盘，交出游戏盘"
+    ],
+    "rewards": [
+      "20000 EZD、21216 EXP、50 ARK 装备信任点、ACH 头盔 +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-treasure-beyond-measure": {
+    "title": "无法估量的宝藏",
+    "requirements": [
+      "找到地铁控制室，找到导弹发射器，",
+      "交上导弹发射器"
+    ],
+    "rewards": [
+      "20000 EZD、35360 EXP、50 ARK 装备信任点、RYS-T 头盔 +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-perfect-collaboration": {
+    "title": "完美协作",
+    "requirements": [
+      "找到下水道区域后面的房间"
+    ],
+    "rewards": [
+      "20000 EZD、21216 EXP、40 ARK 装备信任点、ApexMC +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-collectors-edition": {
+    "title": "“珍藏版”",
+    "requirements": [
+      "上交承包商游戏光盘、决战游戏光盘、",
+      "Contractors 游戏光盘收藏版和 Showdown 游戏光盘收藏版"
+    ],
+    "rewards": [
+      "20000 EZD、35360 EXP、40 ARK 装备信任点、WDCS +1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  },
+  "boulder-forge-virtual-realities": {
+    "title": "虚拟现实",
+    "requirements": [
+      "在惠氏农舍、水坝区和都会区找到 VR 耳机。",
+      "上交 VR 耳机"
+    ],
+    "rewards": [
+      "60000 EZD、15200 EXP、10 ARK 装备信任点、G.N.J.背包+1"
+    ],
+    "prerequisitesText": [
+      "待定"
+    ],
+    "eventNote": null
+  }
+}

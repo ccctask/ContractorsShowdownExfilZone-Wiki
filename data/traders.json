@@ -1,0 +1,2606 @@
+{
+  "generatedAt": "2026-04-15T02:52:48.193Z",
+  "source": {
+    "reference": "https://www.eftarkov.com/news/web_205.html",
+    "traders": [
+      {
+        "id": "regiment",
+        "page": "Regiment",
+        "sourceUrl": "https://csez.miraheze.org/wiki/Regiment"
+      },
+      {
+        "id": "ntg",
+        "page": "NTG",
+        "sourceUrl": "https://csez.miraheze.org/wiki/NTG"
+      },
+      {
+        "id": "trupiks",
+        "page": "TRUPIK'S",
+        "sourceUrl": "https://csez.miraheze.org/wiki/TRUPIK%27S"
+      },
+      {
+        "id": "ark",
+        "page": "ARK",
+        "sourceUrl": "https://csez.miraheze.org/wiki/ARK"
+      },
+      {
+        "id": "boulder-forge",
+        "page": "Boulder_Forge",
+        "sourceUrl": "https://csez.miraheze.org/wiki/Boulder_Forge"
+      }
+    ]
+  },
+  "traders": [
+    {
+      "id": "regiment",
+      "pageTitle": "Regiment",
+      "sourceUrl": "https://csez.miraheze.org/wiki/Regiment",
+      "name": {
+        "en": "Regiment",
+        "zh": "Regiment"
+      },
+      "npcName": "Igor",
+      "logoFile": "Icon shop REGIMENT.png",
+      "portraitFile": "img_RegiMerchant.png",
+      "tasks": [
+        {
+          "id": "regiment-a-different-style",
+          "slug": "a-different-style",
+          "order": 1,
+          "title": "A Different Style",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Eliminate 8 Contractors or Scavengers with Rifles"
+          ],
+          "rewards": [
+            "16000 EZD, 2490 EXP, 10 Regiment Trust Points"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:A_Different_Style",
+          "dependencies": []
+        },
+        {
+          "id": "regiment-taste-of-life",
+          "slug": "taste-of-life",
+          "order": 2,
+          "title": "Taste of Life",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Submit 1 Beer"
+          ],
+          "rewards": [
+            "15000 EZD, 3000 EXP, 70 Regiment Trust Points",
+            "30 5.45x39 FMJ, AKS-74U, 1 30-Round 5.45x39 Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Taste_of_Life",
+          "dependencies": [
+            "regiment-a-different-style"
+          ]
+        },
+        {
+          "id": "regiment-explosive-romance",
+          "slug": "explosive-romance",
+          "order": 3,
+          "title": "Explosive Romance",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find Igor's AltiBuy GunPowder",
+            "Find Igor's PowerStation GunPowder",
+            "Turn in Igor's AltiBuy GunPowder",
+            "Turn in Igor's PowerStation GunPowder"
+          ],
+          "rewards": [
+            "15000 EZD, 4560 EXP, 10 Regiment Trust Points",
+            "1 RGN Grenade, 1 RGO Grenade, 1 VOG-25 Grenade"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Explosive_Romance",
+          "dependencies": [
+            "regiment-taste-of-life"
+          ]
+        },
+        {
+          "id": "regiment-submachine-guns",
+          "slug": "submachine-guns",
+          "order": 4,
+          "title": "Submachine Guns",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Eliminate 8 Contractors or Scavengers with SMGs"
+          ],
+          "rewards": [
+            "35000 EZD, 8820 EXP, 40 Regiment Trust Points",
+            "30 .45ACP L-Match, M3A1 .45ACP SMG, M3A1 .45ACP 30-Round Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Submachine_Guns",
+          "dependencies": [
+            "regiment-explosive-romance"
+          ]
+        },
+        {
+          "id": "regiment-shades-for-boom",
+          "slug": "shades-for-boom",
+          "order": 5,
+          "title": "Shades for Boom",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach the \"24hr Car Repair\" building on Suburbs",
+            "Find Igor's Sunglasses",
+            "Turn In Igor's Sunglasses"
+          ],
+          "rewards": [
+            "35000 EZD, 4560 EXP, 40 Regiment Trust Points",
+            "30 5.45x39 PP, AKM 7.62x39, AK74 5.45 30-Round Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Shades_for_Boom",
+          "dependencies": [
+            "regiment-submachine-guns"
+          ]
+        },
+        {
+          "id": "regiment-shotgun-shock",
+          "slug": "shotgun-shock",
+          "order": 6,
+          "title": "Shotgun Shock",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Eliminate 5 Contractors or Scavengers with Pump Shotguns"
+          ],
+          "rewards": [
+            "35000 EZD, 7260 EXP, 40 Regiment Trust Point",
+            "45 12guage Flechette, Sjogren 12gauge Auto-Shotgun"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Shotgun_Shock",
+          "dependencies": [
+            "regiment-shades-for-boom"
+          ]
+        },
+        {
+          "id": "regiment-pistol-glory",
+          "slug": "pistol-glory",
+          "order": 7,
+          "title": "Pistol Glory",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Eliminate 6 Contractors or Scavengers with Pistols"
+          ],
+          "rewards": [
+            "35000 EZD, 7260 EXP, 30 Regiment Trust Points",
+            "30 7.62x39 PS, AKMN-G, AKM Metal 30-Round Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Pistol_Glory",
+          "dependencies": [
+            "regiment-shotgun-shock"
+          ]
+        },
+        {
+          "id": "regiment-reading-habits",
+          "slug": "reading-habits",
+          "order": 8,
+          "title": "Reading Habits",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 1 Flashlight",
+            "Turn in 1 D Battery"
+          ],
+          "rewards": [
+            "35000 EZD, 7260 EXP, 30 Regiment Trust Points,",
+            "30 7.62x39 PS, AKMN-G 7.62x39, AKM 7.62x39 30-Round Metal Mag"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Reading_Habits",
+          "dependencies": [
+            "regiment-pistol-glory"
+          ]
+        },
+        {
+          "id": "regiment-firepower-roundup-i",
+          "slug": "firepower-roundup-i",
+          "order": 9,
+          "title": "Firepower Roundup I",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 1 M92 pistol Found In Raid,",
+            "Turn in 1 M1928 pistol Found In Raid"
+          ],
+          "rewards": [
+            "35000 EZD, 8820 EXP, 20 Regiment Trust Points,",
+            "30 12ga Flechette, 2 F-1 Hand Grenade,",
+            "1 M590 12ga Pump-shotgun"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Firepower_Roundup_I",
+          "dependencies": [
+            "regiment-reading-habits"
+          ]
+        },
+        {
+          "id": "regiment-firepower-roundup-ii",
+          "slug": "firepower-roundup-ii",
+          "order": 10,
+          "title": "Firepower Roundup II",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 1 AKS74U Found In Raid,",
+            "Turn in 1 AR15 Hunter Found In Raid"
+          ],
+          "rewards": [
+            "35000 EZD, 10920 EXP, 20 Regiment Trust Points,",
+            "30 7.62x39 PS, SKS 7.62x39 semi, SKS 7.62x39 15-Round Mag"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Firepower_Roundup_II",
+          "dependencies": [
+            "regiment-firepower-roundup-i"
+          ]
+        },
+        {
+          "id": "regiment-hunter",
+          "slug": "hunter",
+          "order": 11,
+          "title": "Hunter",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Bolt-action: Eliminate 5 targets"
+          ],
+          "rewards": [
+            "35000 EZD, 8820 EXP, 40 Regiment Trust Points",
+            "45 7.62x54R, Mosin-1891 7.62x54R"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Hunter",
+          "dependencies": [
+            "regiment-firepower-roundup-ii"
+          ]
+        },
+        {
+          "id": "regiment-firepower-roundup-iii",
+          "slug": "firepower-roundup-iii",
+          "order": 12,
+          "title": "Firepower Roundup III",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 1 M67 Hand grenade Found In Raid",
+            "Turn in 1 F-1 Hand grenade Found In Raid",
+            "Turn in RGD-5 Hand grenade Found In Raid"
+          ],
+          "rewards": [
+            "35000 EZD, 10920 EXP, 20 Regiment Trust Points,",
+            "2 M67 Hand grenade, 2 RGD-5 Hand grenade"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Firepower_Roundup_III",
+          "dependencies": [
+            "regiment-hunter"
+          ]
+        },
+        {
+          "id": "regiment-my-favorite-i-akm",
+          "slug": "my-favorite-i-akm",
+          "order": 13,
+          "title": "My Favorite I: AKM",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "AKM series: Eliminate 12 targets"
+          ],
+          "rewards": [
+            "35000 EZD, 17520 EXP, 40 Regiment Trust Points,",
+            "1 AK-74N Mod MMC 5.45x39, 2 AK74 5.45x39 30-Round Mag"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:My_Favorite_I:_AKM",
+          "dependencies": [
+            "regiment-firepower-roundup-iii"
+          ]
+        },
+        {
+          "id": "regiment-my-favorite-ii-g18",
+          "slug": "my-favorite-ii-g18",
+          "order": 14,
+          "title": "My Favorite II: G18",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Glock 18c series: Eliminate 6 targets"
+          ],
+          "rewards": [
+            "35000 EZD, 17520 EXP, 40 Regiment Trust Points,",
+            "2 7.62x39 30-Round P-Mag"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:My_Favorite_II:_G18",
+          "dependencies": [
+            "regiment-my-favorite-i-akm"
+          ]
+        },
+        {
+          "id": "regiment-my-favorite-iii-sjogren",
+          "slug": "my-favorite-iii-sjogren",
+          "order": 15,
+          "title": "My Favorite III: Sjogren",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Sjogren series: Eliminate 8 targets"
+          ],
+          "rewards": [
+            "35000 EZD, 17520 EXP, 40 Regiment Trust Points,",
+            "45 12ga Flechette, 1 Flame12 12ga auto-shotgun,",
+            "1 Flame12 12ga 10-Round Mag"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:My_Favorite_III:_Sjogren",
+          "dependencies": [
+            "regiment-my-favorite-ii-g18"
+          ]
+        },
+        {
+          "id": "regiment-my-favourite-iiii-mosin",
+          "slug": "my-favourite-iiii-mosin",
+          "order": 16,
+          "title": "My Favourite IIII: Mosin",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Mosin series: Eliminate 4 targets"
+          ],
+          "rewards": [
+            "35000 EZD, 17520 EXP, 60 Regiment Trust Points,",
+            "30 7.62x39 BP, 1 AKS-74U Mod FZ 5.45x39,",
+            "1 AK74 5.45x39 30-Round Mag"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:My_Favourite_IIII:_Mosin",
+          "dependencies": [
+            "regiment-my-favorite-iii-sjogren"
+          ]
+        },
+        {
+          "id": "regiment-the-best-can",
+          "slug": "the-best-can",
+          "order": 17,
+          "title": "The Best Can",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Submit 5 Can of Pea"
+          ],
+          "rewards": [
+            "35000 EZD, 8820 EXP, 20 Regiment Trust Points",
+            "AKMN 7.62x39, 2 AKM 7.62x39 30-Round Metal Mag"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:The_Best_Can",
+          "dependencies": [
+            "regiment-my-favourite-iiii-mosin"
+          ]
+        },
+        {
+          "id": "regiment-into-the-lion-s-den",
+          "slug": "into-the-lion-s-den",
+          "order": 18,
+          "title": "Into the Lion’s Den",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the Officer Back Room, Turn in 1 Malyuk762 Found In Raid"
+          ],
+          "rewards": [
+            "35000 EZD, 17520 EXP, 60 Regiment Trust Points,",
+            "30 7.62x39 AP, 1 Malyuk762 7.62x39,",
+            "1 7.62x39 30-Round P-Mag"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Into_the_Lion%E2%80%99s_Den",
+          "dependencies": [
+            "regiment-the-best-can"
+          ]
+        },
+        {
+          "id": "regiment-war-within-self",
+          "slug": "war-within-self",
+          "order": 19,
+          "title": "War Within Self",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Eliminate 30 Contractors or Scavengers"
+          ],
+          "rewards": [
+            "35000 EZD, 17520 EXP, 60 Regiment Trust Points,",
+            "30 7.62x39 AP, 1 MX-AKM 7.62x39,",
+            "1 7.62x39 30-Round P-Mag"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:War_Within_Self",
+          "dependencies": [
+            "regiment-into-the-lion-s-den"
+          ]
+        },
+        {
+          "id": "regiment-intermissions",
+          "slug": "intermissions",
+          "order": 20,
+          "title": "Intermissions",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 1 Lighter"
+          ],
+          "rewards": [
+            "35000 EZD, 21216 EXP, 60 Regiment Trust Points,",
+            "45 7.62x54R PS, PKP 7.62x54R LMG rifle, PKP 80-Round Drum"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Intermissions",
+          "dependencies": [
+            "regiment-war-within-self"
+          ]
+        },
+        {
+          "id": "regiment-taste-of-life-ii",
+          "slug": "taste-of-life-ii",
+          "order": 21,
+          "title": "Taste Of Life II",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Mark 1 Wine Barrel, Find Wyeth’s Dry Red Wine",
+            "Turn in Wyeth’s Dry Red Wine",
+            "Successfully extract from Northwest Windmill",
+            "Successfully extract from Farm Road"
+          ],
+          "rewards": [
+            "35000 EZD, 11520 EXP, 10 Regiment Trust Points",
+            "Mosin PU 3.5x Scope, Mosin-91/30 7.62x54R"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Taste_Of_Life_II",
+          "dependencies": [
+            "regiment-intermissions"
+          ]
+        }
+      ],
+      "logoUrl": "https://static.wikitide.net/csezwiki/f/f9/Icon_shop_REGIMENT.png",
+      "portraitUrl": "https://static.wikitide.net/csezwiki/a/a4/Img_RegiMerchant.png"
+    },
+    {
+      "id": "ntg",
+      "pageTitle": "NTG",
+      "sourceUrl": "https://csez.miraheze.org/wiki/NTG",
+      "name": {
+        "en": "NTG",
+        "zh": "NTG"
+      },
+      "npcName": "Maggie",
+      "logoFile": "Icon shop NTG.png",
+      "portraitFile": "img_DocMerchant.png",
+      "tasks": [
+        {
+          "id": "ntg-supply-shortage",
+          "slug": "supply-shortage",
+          "order": 1,
+          "title": "Supply Shortage",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 3 Household Items Found In Raid"
+          ],
+          "rewards": [
+            "15000 EZD, 10 NTG Trust Points, 2180 EXP, 2 Energy Bars,",
+            "2 Civilian Syringes"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Supply_Shortage",
+          "dependencies": []
+        },
+        {
+          "id": "ntg-health-basics",
+          "slug": "health-basics",
+          "order": 2,
+          "title": "Health Basics",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 1 Mouse"
+          ],
+          "rewards": [
+            "15000 EZD, 10 NTG Trust Points, 2480 EXP, 2 Medical Syringes"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Health_Basics",
+          "dependencies": [
+            "ntg-supply-shortage"
+          ]
+        },
+        {
+          "id": "ntg-friend-referral",
+          "slug": "friend-referral",
+          "order": 3,
+          "title": "Friend Referral",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach the Altibuy Market on Suburbs",
+            "Find the Bathroom in the Altibuy Market",
+            "Find Maggie's Precious Camera",
+            "Turn in Maggie's Precious Camera"
+          ],
+          "rewards": [
+            "15000 EZD, 10 NTG Trust Points, 2160 EXP, 1 Bandage,",
+            "1 Suturing Instrument, 1 Civilian Syringe"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Friend_Referral",
+          "dependencies": [
+            "ntg-health-basics"
+          ]
+        },
+        {
+          "id": "ntg-a-friendly-visit",
+          "slug": "a-friendly-visit",
+          "order": 4,
+          "title": "A Friendly Visit",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach the Villa on Suburbs",
+            "Reach the Supply Station on Suburbs"
+          ],
+          "rewards": [
+            "15000 EZD, 20 NTG Trust Points, 3000 EXP, 2 Military Syringes"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:A_Friendly_Visit",
+          "dependencies": [
+            "ntg-friend-referral"
+          ]
+        },
+        {
+          "id": "ntg-reconnect",
+          "slug": "reconnect",
+          "order": 5,
+          "title": "Reconnect",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach The Motel on Suburbs",
+            "Find Maggie's Radio",
+            "Turn in Maggie's Radio"
+          ],
+          "rewards": [
+            "30000 EZD, 50 NTG Trust Points, 4560 EXP, 2 Meat Can L, 3 Painkiller"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Reconnect",
+          "dependencies": [
+            "ntg-a-friendly-visit"
+          ]
+        },
+        {
+          "id": "ntg-intercepted-signal",
+          "slug": "intercepted-signal",
+          "order": 6,
+          "title": "Intercepted Signal",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Mark 3 TRUPIK'S Trucks with the Marker"
+          ],
+          "rewards": [
+            "30000 EZD, 30 NTG Trust Points, 7250 EXP, 2 Compact Ration, 2 Military Syringe"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Intercepted_Signal",
+          "dependencies": [
+            "ntg-reconnect"
+          ]
+        },
+        {
+          "id": "ntg-when-it-rains-it-pours",
+          "slug": "when-it-rains-it-pours",
+          "order": 7,
+          "title": "When It Rains, It Pours",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 3 Valves",
+            "Turn In 3 Insulating Tape"
+          ],
+          "rewards": [
+            "30000 EZD, 30 NTG Trust Points, 7260 EXP, 2 Military Syringe, 2 Advanced Syringe"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:When_It_Rains%2C_It_Pours",
+          "dependencies": [
+            "ntg-intercepted-signal"
+          ]
+        },
+        {
+          "id": "ntg-ntg-investigation-i",
+          "slug": "ntg-investigation-i",
+          "order": 8,
+          "title": "NTG Investigation I",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach the office building near the motel,",
+            "Find the office building 2F lock room,",
+            "Successfully extract from suburb area"
+          ],
+          "rewards": [
+            "30000 EZD, 7260 EXP, 30 NTG Trust Points, EliteOps Green"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:NTG_Investigation_I",
+          "dependencies": [
+            "ntg-when-it-rains-it-pours"
+          ]
+        },
+        {
+          "id": "ntg-ntg-investigation-ii",
+          "slug": "ntg-investigation-ii",
+          "order": 9,
+          "title": "NTG Investigation II",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Mark the windmill 1 & 2 in Clifton"
+          ],
+          "rewards": [
+            "30000 EZD, 8820 EXP, 30 NTG Trust Points,",
+            "Soda drink L, P4 stimulant injector"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:NTG_Investigation_II",
+          "dependencies": [
+            "ntg-ntg-investigation-i"
+          ]
+        },
+        {
+          "id": "ntg-coffee-break",
+          "slug": "coffee-break",
+          "order": 10,
+          "title": "Coffee Break",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Submit 5 Coffee"
+          ],
+          "rewards": [
+            "30000 EZD, 8820 EXP, 30 NTG Trust Points, 3 Morphine injector"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Coffee_Break",
+          "dependencies": [
+            "ntg-ntg-investigation-ii"
+          ]
+        },
+        {
+          "id": "ntg-private-clinic",
+          "slug": "private-clinic",
+          "order": 11,
+          "title": "Private Clinic",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the private clinic, find Maggie’s medical bag,",
+            "Turn in Maggie’s medical bag"
+          ],
+          "rewards": [
+            "30000 EZD, 8820 EXP, 50 NTG Trust Points, EliteOps Green"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Private_Clinic",
+          "dependencies": [
+            "ntg-coffee-break"
+          ]
+        },
+        {
+          "id": "ntg-equipment-upgrade",
+          "slug": "equipment-upgrade",
+          "order": 12,
+          "title": "Equipment Upgrade",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in Radio Scanner, Turn in Radio"
+          ],
+          "rewards": [
+            "30000 EZD, 10920 EXP, 60 NTG Trust Points, 3 H.C. Stimulant injector"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Equipment_Upgrade",
+          "dependencies": [
+            "ntg-private-clinic"
+          ]
+        },
+        {
+          "id": "ntg-keys-to-safety-i",
+          "slug": "keys-to-safety-i",
+          "order": 13,
+          "title": "Keys to Safety I",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in Motel 201 & 206 Keys Found In Raid"
+          ],
+          "rewards": [
+            "30000 EZD, 10920 EXP, 20 NTG Trust Points, Bearkery Storage Key"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Keys_to_Safety_I",
+          "dependencies": [
+            "ntg-equipment-upgrade"
+          ]
+        },
+        {
+          "id": "ntg-key-to-safety-ii",
+          "slug": "key-to-safety-ii",
+          "order": 14,
+          "title": "Key to Safety II",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in East Dam Inlet Key &",
+            "West Dam inlet key Found In Raid"
+          ],
+          "rewards": [
+            "30000 EZD, 10920 EXP, 20 NTG Trust Points, Dock office key"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Key_to_Safety_II",
+          "dependencies": [
+            "ntg-keys-to-safety-i"
+          ]
+        },
+        {
+          "id": "ntg-shadows-of-the-truth-i",
+          "slug": "shadows-of-the-truth-i",
+          "order": 15,
+          "title": "Shadows of the truth I",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the East Inlet tower, Find NTG medical report,",
+            "Reach the Factory C Zone, Find NTG medical report",
+            "Turn in 2 NTG Medical Report"
+          ],
+          "rewards": [
+            "30000 EZD, 10920 EXP, 50 NTG Trust Points, 3 Adrenaline injector"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Shadows_of_the_truth_I",
+          "dependencies": [
+            "ntg-key-to-safety-ii"
+          ]
+        },
+        {
+          "id": "ntg-bearing-burdens",
+          "slug": "bearing-burdens",
+          "order": 16,
+          "title": "Bearing Burdens",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 3 storage battery"
+          ],
+          "rewards": [
+            "30000 EZD, 10920 EXP, 50 NTG Trust Points, 3 KB-22 stimulant injector"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Bearing_Burdens",
+          "dependencies": [
+            "ntg-shadows-of-the-truth-i"
+          ]
+        },
+        {
+          "id": "ntg-path-th-escape-i",
+          "slug": "path-th-escape-i",
+          "order": 17,
+          "title": "Path th Escape I",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Successfully extract from Coast under the broken bridge,",
+            "& northern dock"
+          ],
+          "rewards": [
+            "30000 EZD, 17520 EXP, 50 NTG Trust Points, 3 P4 stimulant injector"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Path_th_Escape_I",
+          "dependencies": [
+            "ntg-bearing-burdens"
+          ]
+        },
+        {
+          "id": "ntg-shadows-of-the-truth-ii",
+          "slug": "shadows-of-the-truth-ii",
+          "order": 18,
+          "title": "Shadows of the truth II",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find NTG medical report mall -1F,",
+            "Find NTG medical report Dam accident truck,",
+            "Find NTG medical report in bunker, Turn in 3 NTG medical report"
+          ],
+          "rewards": [
+            "30000 EZD, 17520 EXP, 60 NTG Trust Points, Factory B zone key"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Shadows_of_the_truth_II",
+          "dependencies": [
+            "ntg-path-th-escape-i"
+          ]
+        },
+        {
+          "id": "ntg-path-th-escape-ii",
+          "slug": "path-th-escape-ii",
+          "order": 19,
+          "title": "Path th Escape II",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Successfully extract from west railways,",
+            "& east metro exit"
+          ],
+          "rewards": [
+            "17520 EXP, 50 NTG Trust Points,",
+            "Adrenaline injector, H.C. stimulant injector,",
+            "KB-22 stimulant injector, P4 stimulant injector"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Path_th_Escape_II",
+          "dependencies": [
+            "ntg-shadows-of-the-truth-ii"
+          ]
+        },
+        {
+          "id": "ntg-death-by-deception",
+          "slug": "death-by-deception",
+          "order": 20,
+          "title": "Death by Deception",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in Armory Key, & sewer room key Found in Raid"
+          ],
+          "rewards": [
+            "30000 EZD, 21216 EXP, 20 NTG Trust Points, Lower sewer exit key,",
+            "2 adrenaline injector"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Death_by_Deception",
+          "dependencies": [
+            "ntg-path-th-escape-ii"
+          ]
+        },
+        {
+          "id": "ntg-shrouded-in-shadows",
+          "slug": "shrouded-in-shadows",
+          "order": 21,
+          "title": "Shrouded in Shadows",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Mark 4 body bags, Find Maggie’s Medical bag,",
+            "Turn in Maggie’s medical bag"
+          ],
+          "rewards": [
+            "30000 EZD, 17520 EXP, 50 NTG Trust Points, G.N.J. Backpack,",
+            "2 KB-22 stimulant injector"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Shrouded_in_Shadows",
+          "dependencies": [
+            "ntg-death-by-deception"
+          ]
+        },
+        {
+          "id": "ntg-rest-in-deep",
+          "slug": "rest-in-deep",
+          "order": 22,
+          "title": "Rest in Deep",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Arrive at the Wyeth Farmhouse, Find the Basement,",
+            "Find the missing scholar"
+          ],
+          "rewards": [
+            "30000 EZD, 5260 EXP, 10 NTG Trust Points, Odldos black Backpack"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Rest_in_Deep",
+          "dependencies": [
+            "ntg-shrouded-in-shadows"
+          ]
+        },
+        {
+          "id": "ntg-golden-dark-lager",
+          "slug": "golden-dark-lager",
+          "order": 23,
+          "title": "Golden Dark Lager",
+          "status": {
+            "unavailable": true,
+            "eventNote": "Wipe April 2025"
+          },
+          "requirements": [
+            "Turn in 1 Festival Brew"
+          ],
+          "rewards": [
+            "26000, Dark lager G +1"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": null,
+          "dependencies": [
+            "ntg-rest-in-deep"
+          ]
+        }
+      ],
+      "logoUrl": "https://static.wikitide.net/csezwiki/d/d9/Icon_shop_NTG.png",
+      "portraitUrl": "https://static.wikitide.net/csezwiki/f/f7/Img_DocMerchant.png"
+    },
+    {
+      "id": "trupiks",
+      "pageTitle": "TRUPIK'S",
+      "sourceUrl": "https://csez.miraheze.org/wiki/TRUPIK%27S",
+      "name": {
+        "en": "TRUPIK'S",
+        "zh": "TRUPIK'S"
+      },
+      "npcName": "Johnny",
+      "logoFile": "Icon shop TRUPIKS.png",
+      "portraitFile": "img_TPMerchant.png",
+      "tasks": [
+        {
+          "id": "trupiks-lights-on",
+          "slug": "lights-on",
+          "order": 1,
+          "title": "Lights On",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 3 Combustible Items Found In Raid"
+          ],
+          "rewards": [
+            "15000 EZD, 2160 EXP, 1 HQ Power Fuel Can L"
+          ],
+          "prerequisitesText": [
+            "None"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Lights_On",
+          "dependencies": []
+        },
+        {
+          "id": "trupiks-the-source-of-life",
+          "slug": "the-source-of-life",
+          "order": 2,
+          "title": "The Source of Life",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Eliminate 3 Scavengers on Suburbs"
+          ],
+          "rewards": [
+            "15000 EZD, 2160 EXP, 1 .45 ACP Ammo Box,",
+            "1 5.56x45 Ammo Box, 1 9x19 Ammo Box,",
+            "Ability to upgrade Water Collector"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:The_Source_of_Life",
+          "dependencies": [
+            "trupiks-lights-on"
+          ]
+        },
+        {
+          "id": "trupiks-handy-tools",
+          "slug": "handy-tools",
+          "order": 3,
+          "title": "Handy Tools",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find The Bakery",
+            "Find Johnny's Drill, turn in Johnny's Drill"
+          ],
+          "rewards": [
+            "35000 EZD, 2490 EXP, Collection Box"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Handy_Tools",
+          "dependencies": [
+            "trupiks-the-source-of-life"
+          ]
+        },
+        {
+          "id": "trupiks-homecoming",
+          "slug": "homecoming",
+          "order": 4,
+          "title": "Homecoming",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach Hyder Town on Suburbs",
+            "find Johnny's Family Tape",
+            "turn in Johnny's Family Tape"
+          ],
+          "rewards": [
+            "27000 EZD, 2490 EXP",
+            "1 12 Gauge Ammo Box, 1 5.45x39 Ammo Box, 1 7.62x39 Ammo Pox"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Homecoming",
+          "dependencies": [
+            "trupiks-handy-tools"
+          ]
+        },
+        {
+          "id": "trupiks-target-practice",
+          "slug": "target-practice",
+          "order": 5,
+          "title": "Target Practice",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach Hyder Town Police Station",
+            "Find Shooting Range Key",
+            "Turn In Shooting Range Key"
+          ],
+          "rewards": [
+            "31000 EZD, 4560 EXP"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Target_Practice",
+          "dependencies": [
+            "trupiks-homecoming"
+          ]
+        },
+        {
+          "id": "trupiks-speaking-of-finance",
+          "slug": "speaking-of-finance",
+          "order": 6,
+          "title": "Speaking Of Finance",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 5 Electrical Items found in raid"
+          ],
+          "rewards": [
+            "30000 EZD, 4560 EXP"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Speaking_Of_Finance",
+          "dependencies": [
+            "trupiks-target-practice"
+          ]
+        }
+      ],
+      "logoUrl": "https://static.wikitide.net/csezwiki/3/39/Icon_shop_TRUPIKS.png",
+      "portraitUrl": "https://static.wikitide.net/csezwiki/d/d4/Img_TPMerchant.png"
+    },
+    {
+      "id": "ark",
+      "pageTitle": "ARK",
+      "sourceUrl": "https://csez.miraheze.org/wiki/ARK",
+      "name": {
+        "en": "ARK",
+        "zh": "ARK"
+      },
+      "npcName": "Tommy",
+      "logoFile": "Icon shop ARK.png",
+      "portraitFile": "img ark1Merchant.png",
+      "tasks": [
+        {
+          "id": "ark-handshake",
+          "slug": "handshake",
+          "order": 1,
+          "title": "Handshake",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Extract from Suburbs"
+          ],
+          "rewards": [
+            "15000 EZD, 2160 EXP, 10 ARK Trust Points, 30 9x19 ammo, 1 BX4 SMG"
+          ],
+          "prerequisitesText": [
+            "None"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Handshake",
+          "dependencies": []
+        },
+        {
+          "id": "ark-friendly-reminder",
+          "slug": "friendly-reminder",
+          "order": 2,
+          "title": "Friendly Reminder",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Eliminate 4 Contractors or Scavengers"
+          ],
+          "rewards": [
+            "15000 EZD, 2490 EXP, 20 ARK Trust Points, 30 5.56x45 mk318 ammo,",
+            "1 M4A1 5.56x45 Assault Rifle, 1 30-round 5.56x45 STANAG magazine"
+          ],
+          "prerequisitesText": [
+            "Handshake"
+          ],
+          "prerequisiteNames": [
+            "Handshake"
+          ],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Friendly_Reminder",
+          "dependencies": [
+            "ark-handshake"
+          ]
+        },
+        {
+          "id": "ark-recon-i",
+          "slug": "recon-i",
+          "order": 3,
+          "title": "Recon I",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach the Military Camp on Suburbs",
+            "Turn In 4 Intel Items Found In Raid"
+          ],
+          "rewards": [
+            "15000 EZD, 2490 EXP, 20 ARK Trust Points, U.S. Military M1 WWII Helmet"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Recon_I",
+          "dependencies": [
+            "ark-friendly-reminder"
+          ]
+        },
+        {
+          "id": "ark-lost-and-found",
+          "slug": "lost-and-found",
+          "order": 4,
+          "title": "Lost and Found",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach the Office Building Near the Motel on Suburbs",
+            "Find the Intel Phone ARK the soldier was carrying",
+            "Turn in Intel Phone ARK"
+          ],
+          "rewards": [
+            "18000 EZD, 3000 EXP, 50 ARK Trust Points, 1 MP5 Scope Rail,",
+            "1 OCP-7 Sight, 30 9x19 PST, 1 MP5, 1 MP5 30-round Magazine"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Lost_and_Found",
+          "dependencies": [
+            "ark-recon-i"
+          ]
+        },
+        {
+          "id": "ark-tracking-device",
+          "slug": "tracking-device",
+          "order": 5,
+          "title": "Tracking Device",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 3 Electric Items Found In Raid",
+            "Turn in 2 Batteries (any type) Found In Raid"
+          ],
+          "rewards": [
+            "35000 EZD, 7600 EXP, 20 ARK Trust Points"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Tracking_Device",
+          "dependencies": [
+            "ark-lost-and-found"
+          ]
+        },
+        {
+          "id": "ark-where-did-the-trucks-go",
+          "slug": "where-did-the-trucks-go",
+          "order": 6,
+          "title": "Where Did the trucks go",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Mark 3 ARK Trucks With Markers on Suburbs"
+          ],
+          "rewards": [
+            "26000 EZD, 7620 EXP, 20 ARK Trust Points",
+            "30 5.56x45 MK318, M4A1 CQBR Rifle, 1 30-Round 5.56x45 STANAG Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Where_Did_the_trucks_go",
+          "dependencies": [
+            "ark-tracking-device"
+          ]
+        },
+        {
+          "id": "ark-imposter",
+          "slug": "imposter",
+          "order": 7,
+          "title": "Imposter",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach The Hyder Town Police Station",
+            "Eliminate The Boss \"Iron Wolf\""
+          ],
+          "rewards": [
+            "60000 EZD, 8820 EXP, 70 ARK Trust Points",
+            "30 5.56x45 MK318, M4A1 \"Agent\", 1 30-Round 5.56x45 STANAG Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Imposter",
+          "dependencies": [
+            "ark-where-did-the-trucks-go"
+          ]
+        },
+        {
+          "id": "ark-inviting-troubles",
+          "slug": "inviting-troubles",
+          "order": 8,
+          "title": "Inviting Troubles",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Eliminate 11 Scavs in Dam"
+          ],
+          "rewards": [
+            "32000 EZD, 8820 EXP, 30 ARK Trust Points",
+            "30 9x19 AP, G18C, 1 17-Round G18C Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Inviting_Troubles",
+          "dependencies": [
+            "ark-imposter"
+          ]
+        },
+        {
+          "id": "ark-the-saboteur",
+          "slug": "the-saboteur",
+          "order": 9,
+          "title": "The Saboteur",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach East Broken Bridge, West Broken Bridge; Mark West & East Broken Bridge Pier With Marker Device On Dam"
+          ],
+          "rewards": [
+            "30000 EZD, 8820 EXP, 30 ARK Trust Points",
+            "30 7.62x51 M80, M1911, 1 10-Round M4DA5 7.62x51"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:The_Saboteur",
+          "dependencies": [
+            "ark-inviting-troubles"
+          ]
+        },
+        {
+          "id": "ark-recon-ii",
+          "slug": "recon-ii",
+          "order": 10,
+          "title": "Recon II",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the dock office on Dam, find Tommy's baseball camera, turn in Tommy's baseball camera"
+          ],
+          "rewards": [
+            "36000 EZD, 10920 EXP, 40 Ark Trust Points",
+            "30 7.62x51 M80, FAL, 1 20-Round 7.62x51 FAL Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Recon_II",
+          "dependencies": [
+            "ark-the-saboteur"
+          ]
+        },
+        {
+          "id": "ark-on-the-trail",
+          "slug": "on-the-trail",
+          "order": 11,
+          "title": "On The Trail",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the military camp next to Dam, find second military camp next to Dam, find 3rd military camp next to broken bridge, mark all 3 tanks next to military camp"
+          ],
+          "rewards": [
+            "80000 EZD, 10920 EXP, 20 ARK Trust Points",
+            "EVO3 SMG, 2 EVO3 50-Round Drum"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:On_The_Trail",
+          "dependencies": [
+            "ark-recon-ii"
+          ]
+        },
+        {
+          "id": "ark-deterrence-i",
+          "slug": "deterrence-i",
+          "order": 12,
+          "title": "Deterrence I",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Eliminate 11 targets with M16A2 series"
+          ],
+          "rewards": [
+            "60000 EZD, 10920 EXP, 10 ARK Trust Points"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Deterrence_I",
+          "dependencies": [
+            "ark-on-the-trail"
+          ]
+        },
+        {
+          "id": "ark-the-betrayer",
+          "slug": "the-betrayer",
+          "order": 13,
+          "title": "The Betrayer",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the rooftop of TRUPIK mall, Eliminate the betrayer, Find and turn in ARK Floppy Disk"
+          ],
+          "rewards": [
+            "60000 EZD, 17520 EXP, 70 ARK Trust Points",
+            "30 5.56x45 MK318, RC416 Rifle, 1 30-Round 5.56x45 STANAG Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:The_Betrayer",
+          "dependencies": [
+            "ark-deterrence-i"
+          ]
+        },
+        {
+          "id": "ark-recon-iii",
+          "slug": "recon-iii",
+          "order": 14,
+          "title": "Recon III",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the Grocery Store & Ellies Shop in clifton; successfully extract from southeast road"
+          ],
+          "rewards": [
+            "60000 EZD, 10920 EXP, 30 ARK Trust Points",
+            "1 StormGruff, 1 PEQ Laser, 1 PiTechS3 BK, 1 ARSD Suppressor"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Recon_III",
+          "dependencies": [
+            "ark-the-betrayer"
+          ]
+        },
+        {
+          "id": "ark-deterrence-ii",
+          "slug": "deterrence-ii",
+          "order": 15,
+          "title": "Deterrence II",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Eliminate 10 targets with: M4A1 Series"
+          ],
+          "rewards": [
+            "60000 EZD, 10920 EXP, 30 ARK Trust Points",
+            "M4A1 Rifle, 1 30-Round 5.56x45 STANAG Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Deterrence_II",
+          "dependencies": [
+            "ark-recon-iii"
+          ]
+        },
+        {
+          "id": "ark-step-up-the-track",
+          "slug": "step-up-the-track",
+          "order": 16,
+          "title": "Step Up The Track",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach Factory A Zone; Mark all 3 Storage Tanks"
+          ],
+          "rewards": [
+            "60000 EZD, 10920 EXP, 30 ARK Trust Points",
+            "30 5.56x45 MK318, M16A2 Rifle, 1 30-Round 5.56x45 STANAG Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Step_Up_The_Track",
+          "dependencies": [
+            "ark-deterrence-ii"
+          ]
+        },
+        {
+          "id": "ark-surveillance",
+          "slug": "surveillance",
+          "order": 17,
+          "title": "Surveillance",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 3 Videotapes"
+          ],
+          "rewards": [
+            "60000 EZD, 17520 EXP, ARK Trust Points",
+            "30 7.62x51 M80, AR-308 Rifle, AR-308 10-Round 7.62x51 Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Surveillance",
+          "dependencies": [
+            "ark-step-up-the-track"
+          ]
+        },
+        {
+          "id": "ark-deterrence-iii",
+          "slug": "deterrence-iii",
+          "order": 18,
+          "title": "Deterrence III",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Eliminate 10 Targets with AR15 Series"
+          ],
+          "rewards": [
+            "60000 EZD, 17520 EXP, 40 ARK Trust Points",
+            "2 60-Round SF-Drum 5.56x45 STANAG Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Deterrence_III",
+          "dependencies": [
+            "ark-surveillance"
+          ]
+        },
+        {
+          "id": "ark-the-battle-of-the-dam",
+          "slug": "the-battle-of-the-dam",
+          "order": 19,
+          "title": "The Battle Of The Dam",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the Dam Interior Substation",
+            "Eliminate Dam BOSS"
+          ],
+          "rewards": [
+            "60000 EZD, 17520 EXP, 70 ARK Trust Points",
+            "30 5.56x45 M995, M16A2 Rifle, 1 30-Round 5.56x45 STANAG Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:The_Battle_Of_The_Dam",
+          "dependencies": [
+            "ark-deterrence-iii"
+          ]
+        },
+        {
+          "id": "ark-the-way-down",
+          "slug": "the-way-down",
+          "order": 20,
+          "title": "The Way Down",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the hound statue, public shower room, and underground medical base's hall"
+          ],
+          "rewards": [
+            "60000 EZD, 17520 EXP, 30 ARK Trust Points",
+            "60 7.62x51 M993"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:The_Way_Down",
+          "dependencies": [
+            "ark-the-battle-of-the-dam"
+          ]
+        },
+        {
+          "id": "ark-undercurrents",
+          "slug": "undercurrents",
+          "order": 21,
+          "title": "Undercurrents",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Eliminate 15 Scavs in Metro"
+          ],
+          "rewards": [
+            "60000 EZD, 17520 EXP, 30 ARK Trust Points",
+            "30 7.62x51 M61, M4DA5 Bolt Action Rifle, 1 M4DA5 7.62x51 10-Round Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Undercurrents",
+          "dependencies": [
+            "ark-the-way-down"
+          ]
+        },
+        {
+          "id": "ark-entangled-paths-i",
+          "slug": "entangled-paths-i",
+          "order": 22,
+          "title": "Entangled Paths I",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find Secret Passage in Restroom, and Warehouse"
+          ],
+          "rewards": [
+            "60000 EZD, 21216 EXP, 30 ARK Trust Points",
+            "30 7.62x51 M61, SECA 17 BK, 1 SECA 17 BK 7.62x51 20-Round Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Entangled_Paths_I",
+          "dependencies": [
+            "ark-undercurrents"
+          ]
+        },
+        {
+          "id": "ark-entangled-paths-ii",
+          "slug": "entangled-paths-ii",
+          "order": 23,
+          "title": "Entangled Paths II",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Successfully Extract From Military Base, And Northern Sewer Extract"
+          ],
+          "rewards": [
+            "60000 EZD, 21216 EXP, 30 ARK Trust Points",
+            "30 5.56x45 AP, M4A1 Mod DD, 1 P-Mag 5.56x45 30-Round STANAG Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Entangled_Paths_II",
+          "dependencies": [
+            "ark-entangled-paths-i"
+          ]
+        },
+        {
+          "id": "ark-big-guys",
+          "slug": "big-guys",
+          "order": 24,
+          "title": "Big Guys",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Mark All 3 BMP Tanks Without The Medical Signs"
+          ],
+          "rewards": [
+            "60000 EZD, 21216 EXP, 30 ARK Trust Points",
+            "30 5.56x45 AP, M4A1 Mod DD, 2 P-Mag 5.56x45 30-Round STANAG Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Big_Guys",
+          "dependencies": [
+            "ark-entangled-paths-ii"
+          ]
+        },
+        {
+          "id": "ark-ruler-in-the-depths",
+          "slug": "ruler-in-the-depths",
+          "order": 25,
+          "title": "Ruler In The Depths",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find The Control Room",
+            "Eliminate Metro BOSS"
+          ],
+          "rewards": [
+            "300000 EZD, 35360 EXP, 30 ARK Trust Points",
+            "30 6.8 Hybrid, XM5, XM5 6.8 25 Round Magazine"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Ruler_In_The_Depths",
+          "dependencies": [
+            "ark-big-guys"
+          ]
+        },
+        {
+          "id": "ark-the-troublemaker-in-red",
+          "slug": "the-troublemaker-in-red",
+          "order": 26,
+          "title": "The Troublemaker In Red",
+          "status": {
+            "unavailable": true,
+            "eventNote": "Christmas 2024"
+          },
+          "requirements": [
+            "Eliminate The Strange Man In Red Helmet"
+          ],
+          "rewards": [
+            "20000 EZD, 2 Holiday Bottles, 6 Holiday Cookies"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": null,
+          "dependencies": [
+            "ark-ruler-in-the-depths"
+          ]
+        },
+        {
+          "id": "ark-beers-and-buns",
+          "slug": "beers-and-buns",
+          "order": 27,
+          "title": "Beers And Buns",
+          "status": {
+            "unavailable": true,
+            "eventNote": "Wipe April 2025"
+          },
+          "requirements": [
+            "Scout the burger store on the 1F of TRUPIK's mall"
+          ],
+          "rewards": [
+            "20000 EZD, Dark Lager G +1, Festival Brew +7"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": null,
+          "dependencies": [
+            "ark-the-troublemaker-in-red"
+          ]
+        },
+        {
+          "id": "ark-festival-security",
+          "slug": "festival-security",
+          "order": 28,
+          "title": "Festival Security",
+          "status": {
+            "unavailable": true,
+            "eventNote": "Wipe April 2025"
+          },
+          "requirements": [
+            "Eliminate Iron wolf, ravager, skull, & ironclad"
+          ],
+          "rewards": [
+            "50000 EZD, Dark Lager G +5, Festival Brew +10"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": null,
+          "dependencies": [
+            "ark-beers-and-buns"
+          ]
+        }
+      ],
+      "logoUrl": "https://static.wikitide.net/csezwiki/1/17/Icon_shop_ARK.png",
+      "portraitUrl": "https://static.wikitide.net/csezwiki/a/a9/Img_ark1Merchant.png"
+    },
+    {
+      "id": "boulder-forge",
+      "pageTitle": "Boulder_Forge",
+      "sourceUrl": "https://csez.miraheze.org/wiki/Boulder_Forge",
+      "name": {
+        "en": "Boulder Forge",
+        "zh": "Boulder Forge"
+      },
+      "npcName": "Maximilian",
+      "logoFile": "Icon shop FORGE.png",
+      "portraitFile": "img_ar2Merchant.png",
+      "tasks": [
+        {
+          "id": "boulder-forge-secret-stash-1",
+          "slug": "secret-stash-1",
+          "order": 1,
+          "title": "Secret Stash 1",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach the Outdoor Drive-In Cinema on Suburbs",
+            "Find Maximilian's Golden Goblet",
+            "Turn In Maximilian's Golden Goblet"
+          ],
+          "rewards": [
+            "20000 EZD, 20 Forge Trust Points, 4580 EXP, 1 Soft Armor,",
+            "1 Mag Pouch M"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Secret_Stash_1",
+          "dependencies": []
+        },
+        {
+          "id": "boulder-forge-better-safe-than-sorry-l",
+          "slug": "better-safe-than-sorry-l",
+          "order": 2,
+          "title": "Better Safe Than Sorry l",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find The Checkpoint",
+            "Find The Truck Unloading Station",
+            "Find The 2 Yellow-ish Huts"
+          ],
+          "rewards": [
+            "20k, Forge Trust Points +30, exp 4560",
+            "Bike protection helmet +1, Mag Pouch M +1, Mag Pouch S +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Better_Safe_Than_Sorry_l",
+          "dependencies": [
+            "boulder-forge-secret-stash-1"
+          ]
+        },
+        {
+          "id": "boulder-forge-covert-evacuation",
+          "slug": "covert-evacuation",
+          "order": 3,
+          "title": "Covert Evacuation",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find Basement Extract on Suburbs",
+            "Successfully Extract from Suburbs"
+          ],
+          "rewards": [
+            "20k, ARK Gear +50, exp 7260,",
+            "RaidExplorer Black +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Covert_Evacuation",
+          "dependencies": [
+            "boulder-forge-better-safe-than-sorry-l"
+          ]
+        },
+        {
+          "id": "boulder-forge-all-pieces-together-l",
+          "slug": "all-pieces-together-l",
+          "order": 4,
+          "title": "All Pieces Together l",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 6 Notebooks"
+          ],
+          "rewards": [
+            "20k, exp 7260, ARK rep +20, Parachute Training helmet +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/All_Pieces_Together_l",
+          "dependencies": [
+            "boulder-forge-covert-evacuation"
+          ]
+        },
+        {
+          "id": "boulder-forge-all-pieces-together-2",
+          "slug": "all-pieces-together-2",
+          "order": 5,
+          "title": "All Pieces Together 2",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 6 Old Phones"
+          ],
+          "rewards": [
+            "TBD"
+          ],
+          "prerequisitesText": [],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/All_Pieces_Together_2",
+          "dependencies": [
+            "boulder-forge-all-pieces-together-l"
+          ]
+        },
+        {
+          "id": "boulder-forge-purge-the-ranks",
+          "slug": "purge-the-ranks",
+          "order": 6,
+          "title": "Purge the Ranks",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find Maximilian's 3 Golden Ingots, turn in Maximilian's 3 Golden Ingots"
+          ],
+          "rewards": [
+            "20000 EZD, 8820 EXP, 20 ARK Gear Trust Points, mag pouch M +3"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Purge_the_Ranks",
+          "dependencies": [
+            "boulder-forge-all-pieces-together-2"
+          ]
+        },
+        {
+          "id": "boulder-forge-better-safe-then-sorry-l",
+          "slug": "better-safe-then-sorry-l",
+          "order": 7,
+          "title": "Better Safe then sorry l",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the checkpoint, find the truck unloading station,",
+            "find the 2 yellow-ish houses"
+          ],
+          "rewards": [
+            "20000 EZD, 4560 EXP, 30 ARK Gear Trust Points, Bike protection helmet +1,",
+            "mag pouch M +1, mag pouch S +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Better_Safe_then_sorry_l",
+          "dependencies": [
+            "boulder-forge-purge-the-ranks"
+          ]
+        },
+        {
+          "id": "boulder-forge-all-pieces-together-lll",
+          "slug": "all-pieces-together-lll",
+          "order": 8,
+          "title": "All pieces together lll",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 6 tape"
+          ],
+          "rewards": [
+            "20000 EZD, 8820 EXP, 20 ARK Gear Trust Points, mag pouch L +4"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:All_pieces_together_lll",
+          "dependencies": [
+            "boulder-forge-better-safe-then-sorry-l"
+          ]
+        },
+        {
+          "id": "boulder-forge-all-pieces-together-lv",
+          "slug": "all-pieces-together-lv",
+          "order": 9,
+          "title": "All pieces together lV",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 3 camera"
+          ],
+          "rewards": [
+            "20000 EZD, 17520 EXP, 40 ARK Gear Trust Points, HyperTec StorageBag +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:All_pieces_together_lV",
+          "dependencies": [
+            "boulder-forge-all-pieces-together-lll"
+          ]
+        },
+        {
+          "id": "boulder-forge-better-safe-than-sorry-ll",
+          "slug": "better-safe-than-sorry-ll",
+          "order": 10,
+          "title": "Better safe than sorry ll",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the water tower near the Altibuy, find the green tent in the TRUPIK plaza,",
+            "find the Cabin overpass, successfully extract from suburb area"
+          ],
+          "rewards": [
+            "20000 EZD, 8820 EXP, 20 ARK Gear Trust Points, 6B47 Military helmet +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Better_safe_than_sorry_ll",
+          "dependencies": [
+            "boulder-forge-all-pieces-together-lv"
+          ]
+        },
+        {
+          "id": "boulder-forge-the-collector",
+          "slug": "the-collector",
+          "order": 11,
+          "title": "The Collector",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in CS figure St, Medium operator #2, elite operator #3,",
+            "heavy operator #4, light operator #5, operator #6, & CS figure G"
+          ],
+          "rewards": [
+            "20000 EZD, 35360 EXP, 40 ARK Gear Trust Points, graphic card +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:The_Collector",
+          "dependencies": [
+            "boulder-forge-better-safe-than-sorry-ll"
+          ]
+        },
+        {
+          "id": "boulder-forge-don-t-play-with-fire",
+          "slug": "don-t-play-with-fire",
+          "order": 12,
+          "title": "Don't Play with Fire",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Mark the 3 north barns with marking devices; Turn in 4 combustible items found in raid"
+          ],
+          "rewards": [
+            "20000 EZD, 10920 EXP, 30 ARK Gear Trust Points, mag pouch M +4"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Don't_Play_with_Fire",
+          "dependencies": [
+            "boulder-forge-the-collector"
+          ]
+        },
+        {
+          "id": "boulder-forge-secret-stash-ll",
+          "slug": "secret-stash-ll",
+          "order": 13,
+          "title": "Secret Stash ll",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the smuggling hideout next to barber shop,",
+            "find the bunker in dam area, find maximilian's golden globe,",
+            "turn in maximilian's golden globe"
+          ],
+          "rewards": [
+            "20000 EZD, 10920 EXP, 30 ARK Gear Trust Points, mag pouch double +4"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Secret_Stash_ll",
+          "dependencies": [
+            "boulder-forge-don-t-play-with-fire"
+          ]
+        },
+        {
+          "id": "boulder-forge-seeing-is-believing",
+          "slug": "seeing-is-believing",
+          "order": 14,
+          "title": "Seeing is Believing",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Mark Inlet Tower 1, 2, 3, & Tower 4"
+          ],
+          "rewards": [
+            "20000 EZD, 10920 EXP, 40 ARK Gear Trust Points, AN/PVS 31 Night Vison +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Seeing_is_Believing",
+          "dependencies": [
+            "boulder-forge-secret-stash-ll"
+          ]
+        },
+        {
+          "id": "boulder-forge-cold-hard-cash-l",
+          "slug": "cold-hard-cash-l",
+          "order": 15,
+          "title": "Cold Hard Cash l",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in 1 Gold Ingot"
+          ],
+          "rewards": [
+            "70000 EZD, 17520 EXP, 40 ARK Gear Trust Points, ACH helmet +1,",
+            "ACH FaceShield +1, Rampage +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Cold_Hard_Cash_l",
+          "dependencies": [
+            "boulder-forge-seeing-is-believing"
+          ]
+        },
+        {
+          "id": "boulder-forge-cold-hard-cash-ll",
+          "slug": "cold-hard-cash-ll",
+          "order": 16,
+          "title": "Cold Hard Cash ll",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Mark the first & second forklift at the dock, mark first & second",
+            "forklift at the factory"
+          ],
+          "rewards": [
+            "20000 EZD, 17520 EXP, 40 ARK Gear Trust Points, ACH FaceShield +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Cold_Hard_Cash_ll",
+          "dependencies": [
+            "boulder-forge-cold-hard-cash-l"
+          ]
+        },
+        {
+          "id": "boulder-forge-cold-hard-cash-lll",
+          "slug": "cold-hard-cash-lll",
+          "order": 17,
+          "title": "Cold Hard Cash lll",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find Maximilian's 3 golden ingots, turn in Maximilian's 3 golden ingots,",
+            "find the top crane"
+          ],
+          "rewards": [
+            "20000 EZD, 17520 EXP, 40 ARK Gear Trust Points, Rampage OD +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Cold_Hard_Cash_lll",
+          "dependencies": [
+            "boulder-forge-cold-hard-cash-ll"
+          ]
+        },
+        {
+          "id": "boulder-forge-better-safe-than-sorry-lll",
+          "slug": "better-safe-than-sorry-lll",
+          "order": 18,
+          "title": "Better safe than sorry lll",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the west inlet towers, find the firewatch tower, find the dam power room"
+          ],
+          "rewards": [
+            "20000 EZD, 17520 EXP, 40 ARK Gear Trust Points, PASGT helmet +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Better_safe_than_sorry_lll",
+          "dependencies": [
+            "boulder-forge-cold-hard-cash-lll"
+          ]
+        },
+        {
+          "id": "boulder-forge-business-development",
+          "slug": "business-development",
+          "order": 19,
+          "title": "Business Development",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Successfully extract from outdoor cinema, central bunker,",
+            "& North Metro exit"
+          ],
+          "rewards": [
+            "20000 EZD, 21216 EXP, 40 ARK Gear Trust Points, ApexBK +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Business_Development",
+          "dependencies": [
+            "boulder-forge-better-safe-than-sorry-lll"
+          ]
+        },
+        {
+          "id": "boulder-forge-hack-to-play",
+          "slug": "hack-to-play",
+          "order": 20,
+          "title": "Hack to Play",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Reach the Factory B Zone, find game disk, turn in game disk"
+          ],
+          "rewards": [
+            "20000 EZD, 21216 EXP, 50 ARK Gear Trust Points, ACH helmet +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Hack_to_Play",
+          "dependencies": [
+            "boulder-forge-business-development"
+          ]
+        },
+        {
+          "id": "boulder-forge-treasure-beyond-measure",
+          "slug": "treasure-beyond-measure",
+          "order": 21,
+          "title": "Treasure Beyond Measure",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the metro control room, find the missile launcher,",
+            "turn in missile launcher"
+          ],
+          "rewards": [
+            "20000 EZD, 35360 EXP, 50 ARK Gear Trust Points, RYS-T helmet +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Treasure_Beyond_Measure",
+          "dependencies": [
+            "boulder-forge-hack-to-play"
+          ]
+        },
+        {
+          "id": "boulder-forge-perfect-collaboration",
+          "slug": "perfect-collaboration",
+          "order": 22,
+          "title": "Perfect Collaboration",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the sewer area back room"
+          ],
+          "rewards": [
+            "20000 EZD, 21216 EXP, 40 ARK Gear Trust Points, ApexMC +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Perfect_Collaboration",
+          "dependencies": [
+            "boulder-forge-treasure-beyond-measure"
+          ]
+        },
+        {
+          "id": "boulder-forge-collectors-edition",
+          "slug": "collectors-edition",
+          "order": 23,
+          "title": "\"Collectors Edition\"",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Turn in contractor game disc, showdown game disc,",
+            "contractors game disc collector's edition, & showdown game disc collector's edition"
+          ],
+          "rewards": [
+            "20000 EZD, 35360 EXP, 40 ARK Gear Trust Points, WDCS +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:%22Collectors_Edition%22",
+          "dependencies": [
+            "boulder-forge-perfect-collaboration"
+          ]
+        },
+        {
+          "id": "boulder-forge-virtual-realities",
+          "slug": "virtual-realities",
+          "order": 24,
+          "title": "Virtual Realities",
+          "status": {
+            "unavailable": false,
+            "eventNote": null
+          },
+          "requirements": [
+            "Find the VR headset in wyeth farmhouse, dam area, & metro area.",
+            "Turn in VR headsets"
+          ],
+          "rewards": [
+            "60000 EZD, 15200 EXP, 10 ARK Gear Trust Points, G.N.J. Backpack +1"
+          ],
+          "prerequisitesText": [
+            "TBD"
+          ],
+          "prerequisiteNames": [],
+          "externalWikiUrl": "https://csez.miraheze.org/wiki/Task:Virtual_Realities",
+          "dependencies": [
+            "boulder-forge-collectors-edition"
+          ]
+        }
+      ],
+      "logoUrl": "https://static.wikitide.net/csezwiki/a/ad/Icon_shop_FORGE.png",
+      "portraitUrl": "https://static.wikitide.net/csezwiki/1/15/Img_ar2Merchant.png"
+    }
+  ]
+}
